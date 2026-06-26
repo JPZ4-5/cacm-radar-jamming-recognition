@@ -78,16 +78,7 @@ For CPU-only debugging, reduce `--batch_size`, `--load_n`, and set `--gpu_ids -1
 
 The released source code is licensed under the Apache License 2.0. See `LICENSE` for details.
 
-## Citation
+## Paper
 
-If you use this code, please cite the associated paper:
+The associated manuscript is currently under submission. Formal citation metadata will be added after a public preprint or accepted version is available.
 
-```bibtex
-@article{zhu2026cacm,
-  title   = {Causality-Aware Constraint Minimization for Robust Radar Jamming Recognition Under Multi-Attribute Distribution Shifts},
-  author  = {Zhu, Baiyu and others},
-  journal = {IEEE Transactions on Aerospace and Electronic Systems},
-  year    = {2026},
-  note    = {Under review}
-}
-```
