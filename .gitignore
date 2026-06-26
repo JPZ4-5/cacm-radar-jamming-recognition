@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.iml
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+
+# Data and generated artifacts
+jamm_dataset*/
+icc_dataset*/
+icc_jamm_dataset*/
+data/**/*.parquet
+data/**/*.mat
+outputs/
+final_tests/
+results*/
+comparative_results*/
+icc_plots_pdf*/
+paper_figures*/
+per_class_heatmaps/
+
+# Model checkpoints and experiment byproducts
+*.ckpt
+*.pt
+*.npy
+*.npz
+*.parquet
+*.mat
+*.log
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip

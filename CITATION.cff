@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Causality-Aware Constraint Minimization for Robust Radar Jamming Recognition Under Multi-Attribute Distribution Shifts"
+message: "If you use this code, please cite the associated paper."
+authors:
+  - family-names: Zhu
+    given-names: Baiyu
+version: 0.1.0
